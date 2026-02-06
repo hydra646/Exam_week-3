@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trafalgar Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header" id="top">
+        <div class="container nav-container">
+          <a class="logo" href="#top">
+            <img src="assets/logo/navbar-logo.png" alt="Trafalgar" />
+            <span>Trafalgar</span>
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-controls="primary-nav"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Toggle navigation</span>
+            <span class="nav-toggle__bar"></span>
+            <span class="nav-toggle__bar"></span>
+            <span class="nav-toggle__bar"></span>
+          </button>
+          <nav class="primary-nav" id="primary-nav">
+            <a class="active" href="#top">Home</a>
+            <a href="#services">Find a doctor</a>
+            <a href="#apps">Apps</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#about">About us</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <h1>Virtual healthcare for you</h1>
+              <p class="lead">
+                Trafalgar provides progressive, and affordable healthcare, accessible on
+                mobile and online for everyone
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#services">Consult today</a>
+              </div>
+            </div>
+            <div class="hero-art">
+              <img
+                src="assets/images/banner-img.png"
+                alt="Doctors providing virtual care"
+              />
+              <div class="hero-dots" aria-hidden="true"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="services" id="services">
+          <div class="container">
+            <div class="section-header">
+              <h2>Our services</h2>
+              <p>
+                We provide to you the best choices for you. Adjust it to your health
+                needs and make sure your healthcare is up to standard.
+              </p>
+            </div>
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="icon">
+                  <img src="assets/icons/icon-1.png" alt="" aria-hidden="true" />
+                </div>
+                <h3>Search doctor</h3>
+                <p>Choose your doctor from thousands of specialists, general, and trusted hospitals.</p>
+              </article>
+              <article class="service-card">
+                <div class="icon">
+                  <img src="assets/icons/icon-2.png" alt="" aria-hidden="true" />
+                </div>
+                <h3>Online pharmacy</h3>
+                <p>Buy your medicines with our mobile application with a simple delivery system.</p>
+              </article>
+              <article class="service-card">
+                <div class="icon">
+                  <img src="assets/icons/icon-3.png" alt="" aria-hidden="true" />
+                </div>
+                <h3>Consultation</h3>
+                <p>Free consultation with our trusted doctors and get the best recommendations.</p>
+              </article>
+              <article class="service-card">
+                <div class="icon">
+                  <img src="assets/icons/icon-4.png" alt="" aria-hidden="true" />
+                </div>
+                <h3>Details info</h3>
+                <p>Free consultation with our trusted doctors and get the best recommendations.</p>
+              </article>
+              <article class="service-card">
+                <div class="icon">
+                  <img src="assets/icons/icon-5.png" alt="" aria-hidden="true" />
+                </div>
+                <h3>Emergency care</h3>
+                <p>You can get 24/7 urgent care for yourself or your children and your lovely family.</p>
+              </article>
+              <article class="service-card">
+                <div class="icon">
+                  <img src="assets/icons/icon-6.png" alt="" aria-hidden="true" />
+                </div>
+                <h3>Tracking</h3>
+                <p>Track and save your medical history and health data in one safe, smart place.</p>
+              </article>
+            </div>
+            <div class="section-actions">
+              <a class="btn btn-outline" href="#about">Learn more</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="about" id="about">
+          <div class="container split">
+            <div class="split-media">
+              <img
+                src="assets/images/leading-healthcare-providers.png"
+                alt="Leading healthcare providers"
+              />
+            </div>
+            <div class="split-content">
+              <h2>Leading healthcare providers</h2>
+              <p>
+                Trafalgar provides progressive, and affordable healthcare, accessible on
+                mobile and online for everyone. To us, it is not just work. We take pride
+                in the solutions we deliver.
+              </p>
+              <a class="btn btn-outline" href="#apps">Learn more</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="apps" id="apps">
+          <div class="container split reverse">
+            <div class="split-media">
+              <img
+                src="assets/images/download-apps-img.png"
+                alt="Download our mobile apps"
+              />
+            </div>
+            <div class="split-content">
+              <h2>Download our mobile apps</h2>
+              <p>
+                Our dedicated patient engagement app and web portal allow you to access
+                information instantaneously (no tedious form, long calls, or administrative
+                hassle).
+              </p>
+              <a class="btn btn-outline" href="#">Download</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+          <div class="container">
+            <div class="testimonial-card">
+              <div class="section-header light">
+                <h2>What our customers are saying</h2>
+              </div>
+              <div class="testimonial-slider">
+                <div class="testimonial-content active">
+                  <div class="testimonial-profile">
+                    <img src="assets/images/user.png" alt="Edward Newgate" />
+                    <div>
+                      <h3>Edward Newgate</h3>
+                      <p>Founder Circle</p>
+                    </div>
+                  </div>
+                  <blockquote>
+                    "Our dedicated patient engagement app and web portal allow you to access
+                    information instantaneously (no tedious form, long calls, or administrative
+                    hassle) and securely."
+                  </blockquote>
+                </div>
+                <div class="testimonial-content">
+                  <div class="testimonial-profile">
+                    <img src="assets/images/user.png" alt="Sarah Johnson" />
+                    <div>
+                      <h3>Sarah Johnson</h3>
+                      <p>CEO MediCare Plus</p>
+                    </div>
+                  </div>
+                  <blockquote>
+                    "Trafalgar has revolutionized how we deliver healthcare to our patients. 
+                    The platform is intuitive, secure, and has significantly improved our 
+                    patient engagement rates."
+                  </blockquote>
+                </div>
+                <div class="testimonial-content">
+                  <div class="testimonial-profile">
+                    <img src="assets/images/user.png" alt="Michael Chen" />
+                    <div>
+                      <h3>Michael Chen</h3>
+                      <p>Healthcare Consultant</p>
+                    </div>
+                  </div>
+                  <blockquote>
+                    "The best healthcare platform I've used. It's affordable, accessible, 
+                    and most importantly, it puts patients first. Highly recommended for 
+                    any healthcare provider."
+                  </blockquote>
+                </div>
+                <div class="testimonial-content">
+                  <div class="testimonial-profile">
+                    <img src="assets/images/user.png" alt="Diana Brooks" />
+                    <div>
+                      <h3>Diana Brooks</h3>
+                      <p>Medical Director</p>
+                    </div>
+                  </div>
+                  <blockquote>
+                    "Implementing Trafalgar in our practice has streamlined our workflow 
+                    and improved patient satisfaction. The mobile app is particularly 
+                    impressive and easy to use."
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-controls">
+              <button class="arrow-btn" aria-label="Previous testimonial">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="dots">
+                <button class="dot active" aria-label="Testimonial 1"></button>
+                <button class="dot" aria-label="Testimonial 2"></button>
+                <button class="dot" aria-label="Testimonial 3"></button>
+                <button class="dot" aria-label="Testimonial 4"></button>
+              </div>
+              <button class="arrow-btn" aria-label="Next testimonial">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="blog" id="blog">
+          <div class="container">
+            <div class="section-header">
+              <h2>Check out our latest article</h2>
+            </div>
+            <div class="blog-grid">
+              <a href="article-1.html" class="blog-card-link">
+                <article class="blog-card">
+                  <img
+                    src="assets/images/article-cover-img-1.png"
+                    alt="Disease detection"
+                  />
+                  <div class="blog-content">
+                    <h3>Disease detection, check up in the laboratory</h3>
+                    <p>In this case, the role of the health laboratory is very important to do a disease detection...</p>
+                    <span class="read-more">Read more <span aria-hidden="true">→</span></span>
+                  </div>
+                </article>
+              </a>
+              <a href="article-2.html" class="blog-card-link">
+                <article class="blog-card">
+                  <img
+                    src="assets/images/article-cover-img-2.png"
+                    alt="Herbal medicines"
+                  />
+                  <div class="blog-content">
+                    <h3>Herbal medicines that are safe for consumption</h3>
+                    <p>Herbal medicine is very widely used at this time because of its very good for your health...</p>
+                    <span class="read-more">Read more <span aria-hidden="true">→</span></span>
+                  </div>
+                </article>
+              </a>
+              <a href="article-3.html" class="blog-card-link">
+                <article class="blog-card">
+                  <img
+                    src="assets/images/article-cover-img-3.png"
+                    alt="Natural care"
+                  />
+                  <div class="blog-content">
+                    <h3>Natural care for healthy facial skin</h3>
+                    <p>A healthy lifestyle should start from now and also for your skin health...</p>
+                    <span class="read-more">Read more <span aria-hidden="true">→</span></span>
+                  </div>
+                </article>
+              </a>
+            </div>
+            <div class="section-actions">
+              <a class="btn btn-outline" href="all-articles.html">View all</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="#top">
+              <img src="assets/logo/footer-logo.png" alt="Trafalgar" />
+              <span>Trafalgar</span>
+            </a>
+            <p>
+              Trafalgar provides progressive, and affordable healthcare, accessible on
+              mobile and online for everyone.
+            </p>
+            <p class="small">©Trafalgar PTY LTD 2026. All rights reserved</p>
+          </div>
+          <div class="footer-links">
+            <h4>Company</h4>
+            <a href="#about">About</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#">Find a doctor</a>
+            <a href="#">Apps</a>
+          </div>
+          <div class="footer-links">
+            <h4>Region</h4>
+            <a href="#">Indonesia</a>
+            <a href="#">Singapore</a>
+            <a href="#">Hongkong</a>
+            <a href="#">Canada</a>
+          </div>
+          <div class="footer-links">
+            <h4>Help</h4>
+            <a href="#">Help center</a>
+            <a href="#">Contact support</a>
+            <a href="#">Instructions</a>
+            <a href="#">How it works</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
